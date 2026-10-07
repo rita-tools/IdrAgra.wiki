@@ -1,5 +1,3 @@
-# Irrigation modes and inputs
-
 > **Review note:** This page is an LLM-written practical summary of the 2025 technical manual. Mode selection and input names were checked against the current IdrAgra code; the guidance should still be reviewed by a model maintainer.
 
 Set the irrigation strategy with `Mode` in `idragra_parameters.txt` (see [Parameter reference](IdrAgra-parameters-guide)):
