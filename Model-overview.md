@@ -1,4 +1,5 @@
-# Model overview
+> [!NOTE]
+> This page describes the model conceptually. For setup details, start from [Preparing a project with IdrAgraTools](Preparing-a-project-with-IdrAgraTools) or the [`idragra_parameters.txt` guide](IdrAgra-parameters-guide).
 
 IdrAgra (standing for *Idrologia Agraria*, Italian for "agricultural hydrology") is a distributed-parameter conceptual model, which allows the simulation of irrigation water distribution in agricultural areas and the estimation of the hydrological balance on a daily basis.
 
@@ -32,7 +33,7 @@ The way irrigation is accounted for by the model varies considerably according t
 
 The main distinction is between the so-called **NEED** and **USE** modes, with the former simulating an ideal scenario in which irrigation events are triggered by RAW depletion, and the latter attempting to simulate a real-world scenario in which irrigation scheduling is turn-based and constrained by water availability in the distribution network.
 
-IdrAgra provides five choices through the `Mode` setting (see [Parameter reference](Parameter-reference)):
+IdrAgra provides five choices through the `Mode` setting (see [Parameter reference](IdrAgra-parameters-guide)):
 
 | Mode | Descriptive name | Practical meaning |
 |---:|---|---|
@@ -40,4 +41,4 @@ IdrAgra provides five choices through the `Mode` setting (see [Parameter referen
 | 1 | [USE](USE-mode) | Simulate water movement from sources to irrigation units, then distribute the available volume among eligible cells |
 | 2 | [NEED, field-capacity target](NEED-modes) | Triggered by RAW depletion; apply amount needed to restore field capacity |
 | 3 | [NEED, fixed volume](NEED-modes) | Triggered by RAW depletion; apply method-dependent fixed amount |
-| 4 | [Scheduled](Scheduled-mode) | Irrigation depths and dates are read from the configured schedule file |
+| 4 | [Scheduled](Scheduled-irrigation-mode) | Irrigation depths and dates are read from the configured schedule file |
