@@ -12,6 +12,8 @@ NEED modes estimate irrigation from crop and soil-water conditions without limit
 | Application-efficiency map | `appl_eff.asc` required | not used |
 | Water-source and district files | not used | not used |
 
+> **Note:** it should be explained what appl_eff represents and why it differs from method-defined efficiency, and whether those values interact with each other or method efficiency is ignored by mode 2.
+
 In Mode 2, [`fc_ratio`](IdrAgra-parameters-guide#fc_ratio) scales the field-capacity target. A value of `1` uses the full calculated target; a lower value applies a corresponding fraction.
 
 In Mode 3, the irrigation-method file supplies the depth applied whenever the irrigation criterion is met. This is useful for representing a known application depth rather than calculating a refill amount.
