@@ -2,16 +2,19 @@
 
 - [Home](Home)
 - [Model overview](Model-overview)
-- [Parameter reference](Parameter-reference)
-- [Project structure](Project-structure)
+- [`idragra_parameters.txt` guide](IdrAgra-parameters-guide)
+- [Preparing a project with IdrAgraTools](Preparing-a-project-with-IdrAgraTools)
+
+### Irrigation
 - [Irrigation modes and inputs](Irrigation-modes-and-inputs)
   - [USE mode](USE-mode)
   - [NEED modes](NEED-modes)
-  - [Scheduled mode](Scheduled-mode)
+  - [Scheduled mode](Scheduled-irrigation-mode)
+  - [Flooded rice](Flooded-rice)
+
+### Running the model
 - [Command-line arguments](Command-line-arguments)
-- [Outputs](Outputs)
-- [Flooded rice](Flooded-rice)
-- [Preparing a project with IdrAgraTools](Preparing-a-project-with-IdrAgraTools)
+- [Simulation outputs](Simulation-outputs)
 
 ---
 
