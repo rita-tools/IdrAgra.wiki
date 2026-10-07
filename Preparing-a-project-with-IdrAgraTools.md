@@ -1,5 +1,3 @@
-# Preparing a project with IdrAgraTools
-
 > **Review note:** This whole page is an LLM-written summary of the February 2025 IdrAgraTools v4 user manual. The exported files were compared with this repository's current demo and readers, but the QGIS interface itself is not part of this repository and could not be code-verified here.
 
 IdrAgraTools is a QGIS plugin for assembling spatial, tabular, and time-series inputs, exporting them into IdrAgra's text/raster formats, launching the preprocessing and simulation executables, and importing results for analysis.
@@ -10,7 +8,10 @@ The v4 manual assumes basic QGIS familiarity and an installed IdrAgraTools plugi
 
 The plugin stores project data in a GeoPackage, a portable SQLite-based GIS database. Current versions described by the manual save the QGIS project into that database and can initialize it with demonstration parameters and data.
 
-> **Version-sensitive information:** The manual mentions QGIS 3.28 LTR as a suggested environment and describes IdrAgraTools v4 as of February 2025. Treat interface names and compatibility recommendations as historical until checked against the plugin version actually installed. The core source in this repository cannot verify QGIS/plugin requirements.
+> [!NOTE]
+> **Version-sensitive information**
+>
+> The manual mentions QGIS 3.28 LTR as a suggested environment and describes IdrAgraTools v4 as of February 2025. Treat interface names and compatibility recommendations as historical until checked against the plugin version actually installed. The core source in this repository cannot verify QGIS/plugin requirements.
 
 ## Recommended workflow
 
@@ -47,7 +48,7 @@ The **Set simulation** dialog described in v4 covers:
 - output path; and
 - monthly or custom-period output aggregation.
 
-The core additionally accepts exact start/end dates and [scheduled Mode 4](Scheduled-mode) through `idragra_parameters.txt`; these are documented in the [Parameter reference](Parameter-reference).
+The core additionally accepts exact start/end dates and [scheduled Mode 4](Scheduled-irrigation-mode) through `idragra_parameters.txt`; these are documented in the [Parameter reference](IdrAgra-parameters-guide).
 
 ### 4. Export in dependency order
 
@@ -82,10 +83,13 @@ These are also the names used by the bundled demo. They differ from the executab
 
 There is also a small filename difference in the supplied materials: the v4 manual calls the district file `irr_district.txt`, while the current parameter default and bundled demo use `irr_districts.txt`.
 
-> **Manual/code divergence to review:** `IrrDistr_list_fn` defaults to `irr_districts.txt` (plural), and the demo contains that plural filename. The IdrAgraTools v4 manual lists `irr_district.txt` (singular). A plugin export is safe if its generated `idragra_parameters.txt` names the file it actually produced; otherwise this mismatch will cause Mode 1 to fail while opening water-source inputs.
+> [!WARNING]
+> **Manual/code divergence to review**
+>
+> `IrrDistr_list_fn` defaults to `irr_districts.txt` (plural), and the demo contains that plural filename. The IdrAgraTools v4 manual lists `irr_district.txt` (singular). A plugin export is safe if its generated `idragra_parameters.txt` names the file it actually produced; otherwise this mismatch will cause Mode 1 to fail while opening water-source inputs.
 
 ## Reading run feedback
 
 Export, CropCoef, and IdrAgra messages appear in the plugin's process dialog. Resolve errors at the stage that produced them rather than continuing with stale files. After a successful simulation, IdrAgraTools can generate input-overview and annual/irrigation-unit reports and can import or aggregate output maps for QGIS analysis.
 
-The available report and analysis commands are plugin-version dependent. The core output switches documented in [Parameter reference](Parameter-reference) determine which source files are available for those tools.
+The available report and analysis commands are plugin-version dependent. The core output switches documented in [Parameter reference](IdrAgra-parameters-guide) determine which source files are available for those tools.
