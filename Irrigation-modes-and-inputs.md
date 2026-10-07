@@ -2,7 +2,7 @@
 
 > **Review note:** This page is an LLM-written practical summary of the 2025 technical manual. Mode selection and input names were checked against the current IdrAgra code; the guidance should still be reviewed by a model maintainer.
 
-Set the irrigation strategy with `Mode` in `idragra_parameters.txt` (see [Parameter reference](Parameter-reference)):
+Set the irrigation strategy with `Mode` in `idragra_parameters.txt` (see [Parameter reference](IdrAgra-parameters-guide)):
 
 | Mode | Strategy | Use it when... |
 |---:|---|---|
@@ -10,13 +10,13 @@ Set the irrigation strategy with `Mode` in `idragra_parameters.txt` (see [Parame
 | 1 | [USE](USE-mode) | Irrigation is limited by water-source availability and delivery through irrigation units. |
 | 2 | [NEED: field-capacity target](NEED-modes) | You want IdrAgra to estimate the depth needed to replenish soil moisture. |
 | 3 | [NEED: fixed depth](NEED-modes) | You want soil moisture to trigger a fixed application depth. |
-| 4 | [Scheduled irrigation](Scheduled-mode) | You have dated irrigation instructions for irrigation units. |
+| 4 | [Scheduled irrigation](Scheduled-irrigation-mode) | You have dated irrigation instructions for irrigation units. |
 
 Mode 0 requires no irrigation maps or method files. The crop and soil-water balance still run, so it can be used to represent rainfed conditions or compare irrigated and non-irrigated scenarios.
 
 ## Irrigation methods
 
-Modes 1–4 use irrigation-method files stored in `IrrMethPath`. `IrrMethFileName` identifies the list of available methods, and `irr_meth.asc` assigns a method ID to each irrigated cell. If `SoilUseVarFlag` is enabled, use `irr_meth_<year>.asc` instead. See [Parameter reference](Parameter-reference) for these settings.
+Modes 1–4 use irrigation-method files stored in `IrrMethPath`. `IrrMethFileName` identifies the list of available methods, and `irr_meth.asc` assigns a method ID to each irrigated cell. If `SoilUseVarFlag` is enabled, use `irr_meth_<year>.asc` instead. See [Parameter reference](IdrAgra-parameters-guide) for these settings.
 
 The list file contains `IrrMethNum`, followed by a `List` block with one filename per method. Each method file can contain:
 
@@ -38,7 +38,7 @@ If a method does not provide its own season, IdrAgra uses `StartIrrSeason` and `
 
 ## Inputs by mode
 
-| Input | 0 | [1](USE-mode) | [2](NEED-modes) | [3](NEED-modes) | [4](Scheduled-mode) |
+| Input | 0 | [1](USE-mode) | [2](NEED-modes) | [3](NEED-modes) | [4](Scheduled-irrigation-mode) |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Irrigation-method list and files | — | ✓ | ✓ | ✓ | ✓ |
 | `irr_meth.asc` or yearly variants | — | ✓ | ✓ | ✓ | ✓ |
