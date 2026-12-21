@@ -19,7 +19,6 @@ Most settings are technically optional because IdrAgra applies internal defaults
 - [Soil-water, runoff and layer parameters](#soil-water-runoff-and-layer-parameters)
 - [Irrigation season and source files](#irrigation-season-and-source-files)
 - [Output controls](#output-controls)
-- [DTx settings (deprecated)](#dtx-settings-deprecated)
 
 ## File structure and syntax
 
