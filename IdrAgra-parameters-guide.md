@@ -4,10 +4,10 @@
 
 It contains settings for the simulation mode and period, capillary rise, warm-up and initial conditions, input/output paths, output generation and several global numerical parameters.
 
-Most settings are technically optional because IdrAgra applies internal defaults. Parameters without a safe code default are marked **Required**.
+This page provides information on how to build (or interpret) this file, listing all of the accepted entries and their internal defaults.
 
 > [!NOTE]
-> When IdrAgra is launched, it looks for `idragra_parameters.txt` in the working directory. A different file can be selected with the [`-f` / `-filename` command-line option](Command-line-arguments).
+> When IdrAgra is launched, it looks for a file named `idragra_parameters.txt` in the working directory. A different location and/or filename can be selected with the [`-f` / `-filename` command-line option](Command-line-arguments).
 
 ## On this page
 
@@ -22,20 +22,19 @@ Most settings are technically optional because IdrAgra applies internal defaults
 
 ## File structure and syntax
 
+Meaningful lines in the file follow the "VariableName = value" format (e.g.: "sim_mode = 1" is telling the model to run in simulation mode 1).
+
 - Blank lines are ignored.
 - Anything after `#` is a comment and is ignored.
-- Most variables can appear in any order, but dependency-sensitive settings must precede the values that use them. In particular, place `SoilUsesNum` before `SimulatedSoilUses` and `DTxNumXs` before any `DTx_x` values.
-- Group output switches such as `prt_all` act where they occur, so a later group switch can replace earlier individual choices.
 - The accepted structure is `VariableName = value`.
+- Most of the variables are optional: if omitted, their default value will be used.
 - Variable names and values are not case-sensitive.
-- Spaces and tabs are accepted around `=`.
+- Spaces and tabs are accepted, but not required, around `=`.
 - Multiple variables cannot be set on the same line.
 - Folder paths are relative to the directory from which IdrAgra is run and must use `\\` as the delimiter.
-- Paths containing spaces should be enclosed in quotes, for example `Path = "a path"`.
+- Paths containing spaces should be enclosed in quotes, e.g.: `Path = "the path\\to\\my folder"`.
 - Boolean variables accept only `T` (true) and `F` (false).
-
-> [!IMPORTANT]
-> **Order matters for a few settings.** Put `SoilUsesNum` before `SimulatedSoilUses`, and `DTxNumXs` before `DTx_x`. Output group switches such as `prt_all` are also applied where they occur, so a later group switch can override choices made earlier in the file.
+- Output group switches such as `prt_all` are applied where they occur, so a later group switch can override choices made earlier in the file.
 
 ---
 
