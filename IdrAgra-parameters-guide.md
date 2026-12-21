@@ -4,7 +4,8 @@
 
 It contains settings for the simulation mode and period, capillary rise, warm-up and initial conditions, input/output paths, output generation and several global numerical parameters.
 
-This page provides information on how to build (or interpret) this file, listing all of the accepted entries and their internal defaults.
+This page provides information on how to build (or interpret) this file, listing all of the accepted entries and their internal defaults.  
+Note that you do not need to write the entire file from scratch - you can start from the file that shipped along your IdrAgra release (e.g. `IdrAgra_v3.1.1_Windows\demo\idragra_parameters.txt`) and edit it according to your simulation's needs.
 
 > [!NOTE]
 > When IdrAgra is launched, it looks for a file named `idragra_parameters.txt` in the working directory. A different location and/or filename can be selected with the [`-f` / `-filename` command-line option](Command-line-arguments).
@@ -201,23 +202,10 @@ Whether wind speed is interpolated between the selected weather stations.
 
 Whether radiation is interpolated between the selected weather stations.
 
-### `SoilUsesNum`
-> **Type:** Integer · **Default:** `1`
-
-Number of soil-use classes included in each phenological series.
-
-### `SimulatedSoilUses`
-> **Type:** Integer array · **Required:** no code default
-
-> [!IMPORTANT]
-> `SoilUsesNum` must appear before this parameter in the file, and the listed IDs must be consistent with the crop/phenology inputs.
-
-IDs of the soil-use classes to simulate. Place `SoilUsesNum` before this setting in the parameter file.
-
 ### `RandSowDaysSym`
 > **Type:** String · **Default:** `symmetric`
 
-Shape of the sowing-date randomization window.
+Shape of the sowing-date randomization window (`symmetric` / `asymmetric`).
 
 ### `RandSowDaysWind`
 > **Type:** Integer · **Default:** `0` · **Unit:** days
