@@ -28,7 +28,7 @@ Meaningful lines in the file follow the `VariableName = value` format (e.g.: `si
 - Anything after `#` is a comment and is ignored.
 - Most of the variables are optional: if omitted, their default value will be used.
 - Variable names and values are not case-sensitive.
-- Spaces and tabs are accepted, but not required, around `=`.
+- Spaces and tabs are accepted, but not required, around `=`: `VariableName=value`, `VariableName   =value` and `VariableName  =   value` are all accepted.
 - Multiple variables cannot be set on the same line.
 - Folder paths are relative to the directory from which IdrAgra is run and must use `\\` as the delimiter.
 - Paths containing spaces should be enclosed in quotes, e.g.: `Path = "the path\\to\\my folder"`.
