@@ -22,11 +22,10 @@ This page provides information on how to build (or interpret) this file, listing
 
 ## File structure and syntax
 
-Meaningful lines in the file follow the "VariableName = value" format (e.g.: "sim_mode = 1" is telling the model to run in simulation mode 1).
+Meaningful lines in the file follow the `VariableName = value` format (e.g.: `sim_mode = 1` is telling the model to run in simulation mode 1).
 
 - Blank lines are ignored.
 - Anything after `#` is a comment and is ignored.
-- The accepted structure is `VariableName = value`.
 - Most of the variables are optional: if omitted, their default value will be used.
 - Variable names and values are not case-sensitive.
 - Spaces and tabs are accepted, but not required, around `=`.
