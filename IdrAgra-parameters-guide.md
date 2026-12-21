@@ -2,14 +2,12 @@
 
 `idragra_parameters.txt` is the main configuration file controlling IdrAgra's behaviour.
 
-It contains settings for the simulation mode and period, capillary rise, warm-up and initial conditions, input/output paths, meteorological interpolation, irrigation, and output generation.
+It contains settings for the simulation mode and period, capillary rise, warm-up and initial conditions, input/output paths, output generation and several global numerical parameters.
 
 Most settings are technically optional because IdrAgra applies internal defaults. Parameters without a safe code default are marked **Required**.
 
 > [!NOTE]
-> **How to use this reference:** parameter names, types, and defaults are intended to track the current IdrAgra parser. Explanatory text provides user guidance; where a setting is mode-specific, follow the linked mode page as well.
-
-When IdrAgra is launched, it looks for `idragra_parameters.txt` in the working directory. A different file can be selected with the [`-f` / `-filename` command-line option](Command-line-arguments).
+> When IdrAgra is launched, it looks for `idragra_parameters.txt` in the working directory. A different file can be selected with the [`-f` / `-filename` command-line option](Command-line-arguments).
 
 ## On this page
 
